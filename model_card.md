@@ -71,6 +71,6 @@ Les performances sont **homogènes** entre les 3 classes : aucune espèce n'est 
 - **Score parfait de 100 %** → ne pas l'interpréter comme une garantie, il s'explique par la simplicité du dataset et la petite taille du jeu de test.
 
 ## Reproductibility
-Git commit (git_sha): GIT_SHA
+Git commit (git_sha): 25c3fbca57d290af3cf2bb24cca6f3fa2175787a
 MLflow run_id: N/A (non utilisé dans ce chapitre)
 Dataset hash: N/A (non utilisé dans ce chapitre)
