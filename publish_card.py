@@ -1,7 +1,7 @@
 import os
 from huggingface_hub import HfApi, ModelCard
 
-REPO_ID = "MonVraiUsername/ch02-iris"
+REPO_ID = "NOUR46/ch02-iris"
 
 token = os.getenv("HF_TOKEN")
 if token is None:
